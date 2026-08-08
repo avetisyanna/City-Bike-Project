@@ -9,12 +9,11 @@ It follows a step-by-step data analytics workflow: downloading data, cleaning an
 ## Project Structure
 
 ```text
-.
+
 ├── README.md
 ├── requirements.txt
 ├── data
-│   └── citibike
-            └── JC ── .gitkeep
+      └── JC 
 ├── .gitignore
 └── notebooks
     ├── 1_Download_Citibike_Jersey_Data.ipynb
