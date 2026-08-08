@@ -20,7 +20,8 @@ It follows a step-by-step data analytics workflow: downloading data, cleaning an
     ├── 2_Data_Enrichment.ipynb
     ├── 3_Weather_Data.ipynb
     ├── 4_Data_Visualization.ipynb
-    └── 5_Neighborhood_Analysis.ipynb
+    ├── 5_Neighborhood_Analysis.ipynb
+    └── 6_SQL_Alchemy.ipynb
 ```
 
 ---
