@@ -13,6 +13,7 @@ It follows a step-by-step data analytics workflow: downloading data, cleaning an
 ├── README.md
 ├── requirements.txt
 ├── data
+      ├── citibike
       └── JC 
 ├── .gitignore
 └── notebooks
