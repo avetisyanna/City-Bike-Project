@@ -4,3 +4,5 @@ data/citibike/JC/*
 /postgis_data
 
 .vscode/
+
+data/
