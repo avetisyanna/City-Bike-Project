@@ -25,6 +25,9 @@ It follows a step-by-step data analytics workflow: downloading data, cleaning an
     └── 6_SQL_Alchemy.ipynb
 ```
 
+![Citi Bike Jersey Dashboard](dashboard/citi_bike_jersey_city_dashboard.png)
+
+
 ---
 
 ## Technologies Used
