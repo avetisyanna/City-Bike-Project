@@ -1,7 +1,10 @@
-pandas
-geopandas
-folium
-plotly
-matplotlib
-ipykernel
 requests
+numpy
+pandas
+plotly
+folium
+statsmodels
+geopandas
+SQLAlchemy
+GeoAlchemy2
+psycopg2-binary
