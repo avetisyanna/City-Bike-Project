@@ -24,7 +24,9 @@ It follows a step-by-step data analytics workflow: downloading data, cleaning an
     ├── 5_Neighborhood_Analysis.ipynb
     └── 6_SQL_Alchemy.ipynb
 ```
+## End-to-End pipeline architecture
 
+![End-to-End pipeline architecture](dashboard/image.png)
 ---
 
 ## Technologies Used
