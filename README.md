@@ -6,10 +6,7 @@ It follows a step-by-step data analytics workflow: downloading data, cleaning an
 
 ---
 
-
-## End to End Pipeline Architecture
-
-![End-to-End pipeline architecture](dashboard/image.png)
+![Citi Bike 2025 Dashboard](dashboard/citi_bike_jersey_city_dashboard.png) 
 
 ## Project Structure
 
@@ -29,8 +26,6 @@ It follows a step-by-step data analytics workflow: downloading data, cleaning an
     ├── 5_Neighborhood_Analysis.ipynb
     └── 6_SQL_Alchemy.ipynb
 ```
-
-![Citi Bike 2025 Dashboard](dashboard/citi_bike_jersey_city_dashboard.png) 
 ---
 
 ## Technologies Used
