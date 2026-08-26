@@ -1,15 +1,12 @@
 # Citi Bike Data Analysis Project
 
-This project analyzes Jersey City Citi Bike trip data for 2025.
-It follows a step-by-step data analytics workflow: downloading data, cleaning and enriching it, adding weather information, creating visualizations, and exploring neighborhood-level geospatial patterns.
+End-to-end analysis of Jersey City Citi Bike 2025 data, combining trip, weather, and geospatial data to identify usage patterns, station performance, and rider behavior.
 
 ---
 
 ![Citi Bike 2025 Dashboard](dashboard/citi_bike_jersey_city_dashboard.png) 
 
 
-## Note
+### Tech Stack
 
-This project was completed as part of my learning process in data analytics.
-
-Some parts are still being improved, especially the geospatial analysis section.
+**Python · Pandas · Plotly · Geospatial Analysis · Data Visualization**
